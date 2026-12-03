@@ -17,7 +17,8 @@ pointman add claude
 - **Yours stays yours:** a Claude Code you installed yourself (Claude's own installer, Homebrew, npm, nix)
   counts as installed and comes first. `pointman add` leaves it as it is, `pointman upgrade` doesn't touch it,
   and `pointman remove` never takes it away.
-- **Signing in:** sign Claude Code in once on each machine (`claude auth login`). `pointman health` and the
+- **Signing in:** sign Claude Code in once on each machine: `/claude add` in the app opens a terminal
+  there running `claude auth login` (`pointman claude add` in a terminal on the machine). `pointman health` and the
   apps' Machines page say when one is signed out.
 - **Spawning:** a node runs agents on any harness it has, so with Claude Code there, `/spawn <name> claude
   [machine] [~/folder]` in a thread starts an agent on it. Spawning on a machine without it is refused at once,
