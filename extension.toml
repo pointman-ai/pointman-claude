@@ -6,8 +6,8 @@
 [extension]
 id = "claude"
 name = "Claude Code"
-version = "0.4.2"
-node = ">=0.6.2,<1"           # [harness.sign_in] args: older nodes refuse it
+version = "0.5.0"
+node = ">=0.6.4,<1"           # its [[commands]] args: older nodes don't run harness.command
 publisher = "aurelio"
 summary = "Anthropic's coding agent: agents spawned as claude run on it."
 
@@ -29,3 +29,12 @@ args = ["auth", "login"]                    # `/claude add` in the app, `pointma
 [harness.mcp]
 via = "flag"
 args = ["--mcp-config", "{value}"]
+
+# its own commands: `/claude update` runs `claude update` on the machine (a harness has no process: its node runs it)
+[[commands]]
+kind = "claude.update"
+title = "Update Claude Code"
+params = { type = "object" }
+slash = "update"
+summary = "Update Claude Code on a machine to its newest version"
+args = ["update"]
