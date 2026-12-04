@@ -35,7 +35,10 @@ pointman add claude
 
 ## Commands and settings
 
-None. Claude Code keeps its own settings, as it does outside Pointman.
+- `/claude update [machine]` runs `claude update` on that machine and posts what it printed: Claude Code's own
+  updater, which updates a package manager's install through that package manager.
+
+No settings: Claude Code keeps its own, as it does outside Pointman.
 
 ## The manifest
 
